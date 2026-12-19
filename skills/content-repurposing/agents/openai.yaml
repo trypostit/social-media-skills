@@ -1,0 +1,4 @@
+interface:
+  display_name: "Content Repurposing by TryPost"
+  short_description: "Reuse a post with only the format changes each platform needs"
+  default_prompt: "Use $content-repurposing to check this Reel for Shorts and TikTok, keeping the original video and wording wherever they fit."
