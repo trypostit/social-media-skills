@@ -92,3 +92,7 @@ Saving a script creates a card in **Create → Ideas**. Nothing gets scheduled o
 ## Suggest a skill
 
 [Open an issue](https://github.com/trypostit/social-media-skills/issues/new) with a task you repeat, a sample input and the result you wish your agent could give you. Use a fictional example or public content you have permission to share.
+
+## License
+
+[MIT](LICENSE) © 2026 TryPost
