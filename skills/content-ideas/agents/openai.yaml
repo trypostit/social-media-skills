@@ -1,0 +1,4 @@
+interface:
+  display_name: "Content Ideas by TryPost"
+  short_description: "Find post ideas in your work, niche outliers and comments"
+  default_prompt: "Use $content-ideas to compare my posts with recent niche outliers and viewer questions, then suggest three original ideas in my voice."

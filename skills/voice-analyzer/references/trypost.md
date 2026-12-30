@@ -1,0 +1,8 @@
+# Retrieving authorized examples
+
+Search the client's available TryPost tools, including deferred ones. Use the existing connection. When absent, offer the official TryPost connector in the host's directory or accept pasted examples. Use a native connection card when the host permits it. Follow the [client setup guide](https://docs.trypost.it/ai/introduction) if necessary. Never ask for credentials.
+
+1. Check the selected workspace and resolve the requested account with `get-workspace-tool` and `list-social-accounts-tool`. Use authorized channels only. The same account can contain multiple writers.
+2. Use `list-posts-tool` with `channels`, `status: published` and pagination. It orders by scheduled date. Check actual publication dates before calling a sample the latest. Distinguish `instagram_reel` from stories and feed posts. Exclude unrelated replies, reposts and translations unless requested. Use `get-post-tool` with the post ID for missing details. No analytics setup or performance ranking is needed.
+3. Inspect the actual media only when relevant and authorized. Use an available trusted playback or transcription capability. Prefer local processing. Do not upload private recordings to another service or spend credits without authorization. If a video cannot be heard, analyze the caption separately and identify the gap. Do not infer speech from a thumbnail or alt text.
+4. Use public post links for traceability when appropriate. Keep media URLs, account IDs, access tokens and full archives out of the guide. Keep temporary recordings out of the project. Respect unavailable, restricted or incomplete data. Never train a model on retrieved material. A request to analyze a voice does not authorize modifying the account.

@@ -2,6 +2,8 @@
 
 Use the author's own words as the starting point. When conversion is necessary, notice cadence, regional language, code-switching, pronouns, register, humor, repetition, uncertainty and where the author stops. Keep these features where they occur. Do not sprinkle mannerisms from other posts into this one. No invented typos, engagement questions, hashtags, lessons or time references.
 
+If the creator provides a VOICE.md, consult only the relevant section when a change of medium requires a wording decision. A compatible source stays verbatim even when the guide suggests a different style. Never treat guide examples as facts about the current piece.
+
 ## A compatible text
 
 X original and Threads destination, assuming both accept the text:

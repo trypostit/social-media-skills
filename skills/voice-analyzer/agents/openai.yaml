@@ -1,0 +1,4 @@
+interface:
+  display_name: "Voice Analyzer by TryPost"
+  short_description: "Map how you write, communicate and build an argument"
+  default_prompt: "Use $voice-analyzer to compare my writing and speech, show the evidence and draft a VOICE.md for my review."
